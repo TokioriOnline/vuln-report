@@ -2606,5 +2606,152 @@
       }
     ],
     "jvn": []
+  },
+  "2026-11-23": {
+    "date": "2026-11-23",
+    "summary": {
+      "critical": 9,
+      "high": 0,
+      "medium": 0,
+      "low": 10,
+      "total": 19
+    },
+    "kev": [
+      {
+        "cveID": "CVE-2026-129448",
+        "product": "Roller",
+        "vendorProject": "Apache",
+        "description": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions.",
+        "dateAdded": "2026-11-20",
+        "dueDate": "2026-11-23"
+      },
+      {
+        "cveID": "CVE-2026-123890",
+        "product": "VMware vCenter",
+        "vendorProject": "Broadcom",
+        "description": "Broadcom VMware vCenter contains an authentication bypass using an alternate path or channel vulnerability in the VMware Directory Service that allows an unauthenticated attacker with network access to vCenter to bypass authentication and gain unauthorized access to the system.",
+        "dateAdded": "2026-11-20",
+        "dueDate": "2026-11-23"
+      },
+      {
+        "cveID": "CVE-2025-42884",
+        "product": "NetWeaver",
+        "vendorProject": "SAP",
+        "description": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
+        "dateAdded": "2026-11-20",
+        "dueDate": "2026-11-23"
+      },
+      {
+        "cveID": "CVE-2026-76466",
+        "product": "Expressway Series",
+        "vendorProject": "Cisco",
+        "description": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service.",
+        "dateAdded": "2026-11-20",
+        "dueDate": "2026-11-23"
+      },
+      {
+        "cveID": "CVE-2024-10441",
+        "product": "DiskStation Manager (DSM)",
+        "vendorProject": "Synology",
+        "description": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
+        "dateAdded": "2026-11-18",
+        "dueDate": "2026-11-21"
+      },
+      {
+        "cveID": "CVE-2026-40217",
+        "product": "LiteLLM",
+        "vendorProject": "BerriAI",
+        "description": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
+        "dateAdded": "2026-11-18",
+        "dueDate": "2026-12-02"
+      },
+      {
+        "cveID": "CVE-2026-90817",
+        "product": "Research Electronic Data Capture (REDCap)",
+        "vendorProject": "Vanderbilt University",
+        "description": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended controller route from a public survey context and supply a crafted file-path or stream parameter during data import processing. Exploitation requires knowledge of a valid public survey hash.",
+        "dateAdded": "2026-11-18",
+        "dueDate": "2026-11-21"
+      },
+      {
+        "cveID": "CVE-2026-90436",
+        "product": "Axis",
+        "vendorProject": "Apache",
+        "description": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
+        "dateAdded": "2026-11-18",
+        "dueDate": "2026-11-21"
+      },
+      {
+        "cveID": "CVE-2026-115731",
+        "product": "Puppet Enterprise",
+        "vendorProject": "Perforce",
+        "description": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without strong verification, an unauthenticated network attacker can obtain a valid certificate and exploit the vulnerability.",
+        "dateAdded": "2026-11-17",
+        "dueDate": "2026-12-01"
+      }
+    ],
+    "jpcert": [
+      {
+        "title": "注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260033.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260035.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: BrotliのC言語実装における境界外書き込みの脆弱性（CVE-2026-111497）に関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260034.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 直近で相次いでいる国内組織における不正アクセスに関する注意喚起  (更新)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260030.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: SiteGuard Server EditionにおけるOSコマンドインジェクションの脆弱性（CVE-2026-106931）に関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260032.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 2026年10月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260031.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: N-able N-centralに複数の脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261118.html#1",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: ImageMagickを利用したアプリケーションに任意のファイルの読み書きなどにつながる脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261118.html#2",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: Synology DiskStation Managerに複数の脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261118.html#3",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: 複数のApple製品に脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261118.html#4",
+        "published": "",
+        "severity": "低"
+      }
+    ],
+    "jvn": []
   }
 }
