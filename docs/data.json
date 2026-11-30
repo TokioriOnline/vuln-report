@@ -2753,5 +2753,208 @@
       }
     ],
     "jvn": []
+  },
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "summary": {
+      "critical": 16,
+      "high": 0,
+      "medium": 0,
+      "low": 10,
+      "total": 26
+    },
+    "kev": [
+      {
+        "cveID": "CVE-2026-120705",
+        "product": "GeoServer",
+        "vendorProject": "OSGeo",
+        "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+        "dateAdded": "2026-11-27",
+        "dueDate": "2026-11-30"
+      },
+      {
+        "cveID": "CVE-2026-129243",
+        "product": "GeoServer",
+        "vendorProject": "OSGeo",
+        "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+        "dateAdded": "2026-11-27",
+        "dueDate": "2026-11-30"
+      },
+      {
+        "cveID": "CVE-2026-136716",
+        "product": "Core",
+        "vendorProject": "Drupal",
+        "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+        "dateAdded": "2026-11-27",
+        "dueDate": "2026-11-30"
+      },
+      {
+        "cveID": "CVE-2026-103406",
+        "product": "Juniper Session Smart Conductor and Session Smart Router",
+        "vendorProject": "Hewlett Packard Enterprise (HPE)",
+        "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-11-28"
+      },
+      {
+        "cveID": "CVE-2026-133469",
+        "product": "Xen Orchestra",
+        "vendorProject": "Vates",
+        "description": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-11-28"
+      },
+      {
+        "cveID": "CVE-2025-41450",
+        "product": "AK-SM 800A Series",
+        "vendorProject": "Danfoss",
+        "description": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-12-09"
+      },
+      {
+        "cveID": "CVE-2023-25914",
+        "product": "AK-SM 800A Series",
+        "vendorProject": "Danfoss",
+        "description": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-11-28"
+      },
+      {
+        "cveID": "CVE-2023-25915",
+        "product": "AK-SM 800A Series",
+        "vendorProject": "Danfoss",
+        "description": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-11-28"
+      },
+      {
+        "cveID": "CVE-2026-133324",
+        "product": "MiCollab",
+        "vendorProject": "Mitel",
+        "description": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-11-28"
+      },
+      {
+        "cveID": "CVE-2026-133275",
+        "product": "MiCollab",
+        "vendorProject": "Mitel",
+        "description": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-11-28"
+      },
+      {
+        "cveID": "CVE-2026-133311",
+        "product": "MiCollab",
+        "vendorProject": "Mitel",
+        "description": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-12-09"
+      },
+      {
+        "cveID": "CVE-2026-133303",
+        "product": "MiCollab",
+        "vendorProject": "Mitel",
+        "description": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-11-28"
+      },
+      {
+        "cveID": "CVE-2026-133323",
+        "product": "MiCollab",
+        "vendorProject": "Mitel",
+        "description": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
+        "dateAdded": "2026-11-25",
+        "dueDate": "2026-11-28"
+      },
+      {
+        "cveID": "CVE-2026-132224",
+        "product": "Web Experimentation",
+        "vendorProject": "Optimizely",
+        "description": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
+        "dateAdded": "2026-11-24",
+        "dueDate": "2026-11-27"
+      },
+      {
+        "cveID": "CVE-2026-131914",
+        "product": "AntiCsrf",
+        "vendorProject": "Idunno",
+        "description": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
+        "dateAdded": "2026-11-24",
+        "dueDate": "2026-11-27"
+      },
+      {
+        "cveID": "CVE-2026-132165",
+        "product": "Core",
+        "vendorProject": "Drupal",
+        "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
+        "dateAdded": "2026-11-24",
+        "dueDate": "2026-11-27"
+      }
+    ],
+    "jpcert": [
+      {
+        "title": "注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260033.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260035.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: BrotliのC言語実装における境界外書き込みの脆弱性（CVE-2026-111497）に関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260034.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 直近で相次いでいる国内組織における不正アクセスに関する注意喚起  (更新)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260030.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: SiteGuard Server EditionにおけるOSコマンドインジェクションの脆弱性（CVE-2026-106931）に関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260032.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 2026年10月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260031.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: 複数のPalo Alto Networks製品に脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261126.html#1",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: Synology DiskStation Managerに複数の脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261126.html#2",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261126.html#3",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: IBM Guardium Data Protectionに複数の脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261126.html#4",
+        "published": "",
+        "severity": "低"
+      }
+    ],
+    "jvn": []
   }
 }
