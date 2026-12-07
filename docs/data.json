@@ -2956,5 +2956,112 @@
       }
     ],
     "jvn": []
+  },
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "summary": {
+      "critical": 4,
+      "high": 0,
+      "medium": 0,
+      "low": 10,
+      "total": 14
+    },
+    "kev": [
+      {
+        "cveID": "CVE-2026-139934",
+        "product": "Azure API Management (APIM)",
+        "vendorProject": "Microsoft",
+        "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+        "dateAdded": "2026-12-04",
+        "dueDate": "2026-12-07"
+      },
+      {
+        "cveID": "CVE-2026-80325",
+        "product": "PingIDM",
+        "vendorProject": "Ping Identity",
+        "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+        "dateAdded": "2026-12-04",
+        "dueDate": "2026-12-07"
+      },
+      {
+        "cveID": "CVE-2026-80326",
+        "product": "PingIDM",
+        "vendorProject": "Ping Identity",
+        "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+        "dateAdded": "2026-12-04",
+        "dueDate": "2026-12-07"
+      },
+      {
+        "cveID": "CVE-2026-87887",
+        "product": "Acronis Backup",
+        "vendorProject": "Acronis",
+        "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+        "dateAdded": "2026-12-03",
+        "dueDate": "2026-12-17"
+      }
+    ],
+    "jpcert": [
+      {
+        "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260036.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260033.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260035.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: BrotliのC言語実装における境界外書き込みの脆弱性（CVE-2026-111497）に関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260034.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 直近で相次いでいる国内組織における不正アクセスに関する注意喚起  (更新)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260030.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: SiteGuard Server EditionにおけるOSコマンドインジェクションの脆弱性（CVE-2026-106931）に関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260032.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: GeoServerに複数の脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#1",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#2",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: 複数のJenkinsプラグインに脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#3",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#4",
+        "published": "",
+        "severity": "低"
+      }
+    ],
+    "jvn": []
   }
 }
