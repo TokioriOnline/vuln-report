@@ -3063,5 +3063,168 @@
       }
     ],
     "jvn": []
+  },
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "summary": {
+      "critical": 11,
+      "high": 1,
+      "medium": 0,
+      "low": 9,
+      "total": 21
+    },
+    "kev": [
+      {
+        "cveID": "CVE-2026-140097",
+        "product": "Vite",
+        "vendorProject": "Vite",
+        "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+        "dateAdded": "2026-12-11",
+        "dueDate": "2026-12-14"
+      },
+      {
+        "cveID": "CVE-2026-136858",
+        "product": "TeamCity",
+        "vendorProject": "JetBrains",
+        "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+        "dateAdded": "2026-12-10",
+        "dueDate": "2026-12-13"
+      },
+      {
+        "cveID": "CVE-2026-147577",
+        "product": "FortiAnalyzer and FortiManager",
+        "vendorProject": "Fortinet",
+        "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+        "dateAdded": "2026-12-10",
+        "dueDate": "2026-12-13"
+      },
+      {
+        "cveID": "CVE-2026-0342",
+        "product": "PAN-OS",
+        "vendorProject": "Palo Alto Networks",
+        "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+        "dateAdded": "2026-12-10",
+        "dueDate": "2026-12-24"
+      },
+      {
+        "cveID": "CVE-2026-105519",
+        "product": "Windows",
+        "vendorProject": "Microsoft",
+        "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+        "dateAdded": "2026-12-10",
+        "dueDate": "2026-12-13"
+      },
+      {
+        "cveID": "CVE-2026-23871",
+        "product": "WhatsApp",
+        "vendorProject": "Meta Platforms",
+        "description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-23"
+      },
+      {
+        "cveID": "CVE-2026-52910",
+        "product": "Kernel",
+        "vendorProject": "Linux",
+        "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-12"
+      },
+      {
+        "cveID": "CVE-2026-142748",
+        "product": ".NET Framework",
+        "vendorProject": "Microsoft",
+        "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-12"
+      },
+      {
+        "cveID": "CVE-2026-145717",
+        "product": "BIG-IP APM",
+        "vendorProject": "F5",
+        "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-12"
+      },
+      {
+        "cveID": "CVE-2026-144435",
+        "product": "AI Guardrails and Red Team",
+        "vendorProject": "F5",
+        "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-23"
+      },
+      {
+        "cveID": "CVE-2026-131530",
+        "product": "Secure Email Gateway",
+        "vendorProject": "Cisco",
+        "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+        "dateAdded": "2026-12-09",
+        "dueDate": "2026-12-12"
+      }
+    ],
+    "jpcert": [
+      {
+        "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260039.html",
+        "published": "",
+        "severity": "高"
+      },
+      {
+        "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (更新)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260036.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260038.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260037.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260033.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+        "link": "https://www.jpcert.or.jp/at/2026/at260035.html",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#1",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#2",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#3",
+        "published": "",
+        "severity": "低"
+      },
+      {
+        "title": "Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性",
+        "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#4",
+        "published": "",
+        "severity": "低"
+      }
+    ],
+    "jvn": []
   }
 }
